@@ -1,0 +1,59 @@
+{
+  "rows": 41188,
+  "cols": 45,
+  "target_counts": {
+    "0": 36548,
+    "1": 4640
+  },
+  "missing_top20": {
+    "age": 0,
+    "dow_cos": 0,
+    "job_entrepreneur": 0,
+    "job_housemaid": 0,
+    "job_management": 0,
+    "job_retired": 0,
+    "job_self-employed": 0,
+    "job_services": 0,
+    "job_student": 0,
+    "job_technician": 0,
+    "job_unemployed": 0,
+    "marital_married": 0,
+    "marital_single": 0,
+    "education_basic.6y": 0,
+    "education_basic.9y": 0,
+    "education_high.school": 0,
+    "education_illiterate": 0,
+    "education_professional.course": 0,
+    "education_university.degree": 0,
+    "contact_telephone": 0
+  },
+  "accuracy": 0.9130857004127215,
+  "recall": 0.39655172413793105,
+  "classification_report": {
+    "0": {
+      "precision": 0.9274047186932849,
+      "recall": 0.9786593707250342,
+      "f1-score": 0.9523429179978701,
+      "support": 7310.0
+    },
+    "1": {
+      "precision": 0.7022900763358778,
+      "recall": 0.39655172413793105,
+      "f1-score": 0.5068870523415978,
+      "support": 928.0
+    },
+    "accuracy": 0.9130857004127215,
+    "macro avg": {
+      "precision": 0.8148473975145814,
+      "recall": 0.6876055474314826,
+      "f1-score": 0.729614985169734,
+      "support": 8238.0
+    },
+    "weighted avg": {
+      "precision": 0.9020458466238901,
+      "recall": 0.9130857004127215,
+      "f1-score": 0.9021628933160273,
+      "support": 8238.0
+    }
+  }
+}

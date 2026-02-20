@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    ports:
+      - "8888:8888"
+    volumes:
+      - "./src:/opt/project/src"
+      - "./data:/opt/project/data"
+      - "./config:/opt/project/config"
+      - "./example:/opt/project/example"
+      - "./output:/opt/project/output"
+      - "./notebook:/opt/project/notebook"
+    tty: true
+    stdin_open: true

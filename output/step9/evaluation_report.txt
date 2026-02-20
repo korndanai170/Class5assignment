@@ -1,0 +1,21 @@
+Step 9: Evaluation on Test Set
+============================================================
+
+--- Logistic Regression ---
+  Accuracy:  0.8668
+  Precision: no=0.9856, yes=0.4541 (macro=0.7199)
+  Recall:    no=0.8625, yes=0.9009 (macro=0.8817)
+  F1-score:  no=0.9199, yes=0.6038 (macro=0.7619)
+  Confusion matrix:
+[[6303 1005]
+ [  92  836]]
+
+
+--- Random Forest ---
+  Accuracy:  0.8992
+  Precision: no=0.9719, yes=0.5357 (macro=0.7538)
+  Recall:    no=0.9128, yes=0.7920 (macro=0.8524)
+  F1-score:  no=0.9414, yes=0.6391 (macro=0.7903)
+  Confusion matrix:
+[[6671  637]
+ [ 193  735]]

@@ -1,0 +1,8 @@
+{
+  "timestamp": "20260220_210027",
+  "model_path": "model_outputs/tabular_model_20260220_210027.h5",
+  "artifact_dir": "model_outputs/artifacts_20260220_210027",
+  "threshold": 0.7,
+  "validation_f1": 0.7142857142857143,
+  "split": "95/5 split, 95% train / 5% val inside train_val"
+}

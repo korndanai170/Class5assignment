@@ -1,0 +1,25 @@
+{
+  // Enable CSV file association and highlighting
+  "files.associations": {
+    "*.csv": "csv"
+  },
+  
+  // Enable editor features for CSV files
+  "[csv]": {
+    "editor.wordWrap": "off",
+    "editor.quickSuggestions": {
+      "other": false,
+      "comments": false,
+      "strings": false
+    }
+  },
+  
+  // Rainbow CSV extension settings (if installed)
+  "rainbow_csv.enabled": true,
+  "rainbow_csv.separator": ",",
+  "rainbow_csv.multiline_limit": 1000,
+  
+  // CSV to Table extension settings (if installed)
+  "csvToTable.delimiter": ",",
+  "csvToTable.encoding": "utf8"
+}

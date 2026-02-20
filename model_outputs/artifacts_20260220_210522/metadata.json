@@ -1,0 +1,16 @@
+{
+  "timestamp": "20260220_210522",
+  "model_path": "model_outputs/artifacts_20260220_210522/model.pkl",
+  "artifact_dir": "model_outputs/artifacts_20260220_210522",
+  "threshold": 0.43499999999999994,
+  "validation_f1": 0.8666666666666667,
+  "test_f1": 0.8813559322033898,
+  "best_config": {
+    "n_estimators": 800,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": 0.5
+  },
+  "model_type": "sklearn_extratrees",
+  "split": "95/5 split, 95% train / 5% val inside train_val"
+}
